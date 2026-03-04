@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+      
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap">
+</head>
+
+<body>
+    <!--HERO SECTION-->
+    <header class="hero">
+        <nav class="navbar">
+            <div class="logo">
+                NovaX
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <button cta-btn>Get Started</button>
+        </nav>
+        <div class="hero-content">
+            <h1>We build Digital Experiences</h1>
+            <p>Modern websites and applications designed to grow your business.</p>
+            <div class="hero-buttons">
+                <button class="primary-btn">
+                    Our Work
+                </button>
+                <button class="secondary-btn">Learn More</button>
+            </div>
+        </div>
+    </header>
+    <section class="services fade-in">
+    <h2>Our Services</h2>
+    <div class="service-container">
+        <div class="service-card">
+            <h3>Web Design</h3>
+            <p>Modern and Responsive website designs for businesses.</p>
+        </div>
+        <div class="service-card">
+            <h3>App Development</h3>
+            <p>High performance mobile and web application.</p>
+        </div>
+        <div class="service-card">
+            <h3>Digital Marketing</h3>
+            <p>SEO, branding and digital growth strategies.</p>
+        </div>
+    </div>
+</section>
+<section class="portfolio fade-in">
+    <h2>Our Work</h2>
+    <div class="portfolio-container">
+        <div class="portfolio-item">Project 1</div>
+        <div class="portfolio-item">Project 2</div>
+        <div class="portfolio-item">Project 3</div>
+        <div class="portfolio-item">Project 4</div>
+    </div>
+</section>
+<section class="about fade-in" id="about">
+    <div class="about-container">
+        <div class="about-text">
+            <h2>About NovaX</h2>
+            <p>
+                NovaX is a creative digital agency focused on building modern, high-performing websites and digital experiences for brands that want to stand out.
+            </p>
+            <p>
+                We combine design, development, and strategy to help businesses grow online with confidence.
+            </p>
+        </div>
+        <div class="about-image">
+            <div class="image-placeholder">Image</div>
+        </div>
+    </div>
+</section>
+<section class="contact fade-in" id="contact">
+    <h2>Contact Us</h2>
+
+    <form action="" class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <textarea name="" placeholder="Your Message" id=""rows="5"required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+<footer class="footer">
+    <p>©️ 2026 NovaX Agency. All rights reserved.
+    </p>
+</footer>
+<script>
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+    const faders = document.querySelectorAll('.fade-in');
+    window.addEventListener('scroll', () => {
+        faders.forEach(section => {
+            const sectionTop = section.getBoundingClientRect().top;
+            const triggerPoint = window.innerHeight - 100;
+            if (sectionTop  < triggerPoint){
+                section.classList.add('show');
+            }
+        }
+            
+        );
+    });
+</script>
+</body>
+</html>
